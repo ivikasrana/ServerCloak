@@ -29,6 +29,7 @@ IP addresses are mapped to countries (IPv4 and IPv6 lists), so you can review an
 | `ServerCloakData` | Shared library: firewall policy manager, service installer, IP-to-country lookup, IP range helpers. |
 | `ServerCloak2` | Desktop UI (Material design) for installing the service, viewing attacker IP logs and country logs. |
 | `ConsoleTest` | Console harness for testing detection code. |
+| `ServerCloak.Tests` | xUnit tests for the IP range parsing, bit-mask helpers and value-conversion extensions. |
 
 ## Requirements
 
@@ -46,6 +47,14 @@ msbuild ServerCloak2.sln /p:Configuration=Release /p:Platform="Any CPU"
 ```
 
 Or open `ServerCloak2.sln` in Visual Studio and build.
+
+## Tests
+
+The unit tests cover the platform-independent code and run on Windows, Linux or macOS with the .NET 10 SDK:
+
+```sh
+dotnet test ServerCloak.Tests
+```
 
 ## Setup
 

@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerCloakData", "ServerCl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleTest", "ConsoleTest\ConsoleTest.csproj", "{851486CB-2965-4712-88D9-306E0A0D22B9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerCloak.Tests", "ServerCloak.Tests\ServerCloak.Tests.csproj", "{862F064D-A146-4186-83BE-529200B0393F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -63,6 +65,22 @@ Global
 		{851486CB-2965-4712-88D9-306E0A0D22B9}.Release|ARM.ActiveCfg = Release|Any CPU
 		{851486CB-2965-4712-88D9-306E0A0D22B9}.Release|x64.ActiveCfg = Release|Any CPU
 		{851486CB-2965-4712-88D9-306E0A0D22B9}.Release|x86.ActiveCfg = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|ARM.ActiveCfg = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|ARM.Build.0 = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|x64.Build.0 = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Debug|x86.Build.0 = Debug|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|ARM.ActiveCfg = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|ARM.Build.0 = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|x64.ActiveCfg = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|x64.Build.0 = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|x86.ActiveCfg = Release|Any CPU
+		{862F064D-A146-4186-83BE-529200B0393F}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

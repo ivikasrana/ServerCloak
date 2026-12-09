@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <!-- Legacy source files use obsolete serialization APIs and the obsolete string constructor. -->
+    <NoWarn>$(NoWarn);SYSLIB0050;SYSLIB0051;CS0618;CS0162</NoWarn>
+  </PropertyGroup>
+
+  <!--
+    ServerCloakData targets .NET Framework 4.8 and depends on Windows Firewall COM interop,
+    so the platform-independent source files are compiled directly into this test project.
+  -->
+  <ItemGroup>
+    <Compile Include="..\ServerCloakData\IPAddressRange\Bits.cs" Link="Linked\Bits.cs" />
+    <Compile Include="..\ServerCloakData\IPAddressRange\IPAddressRange.cs" Link="Linked\IPAddressRange.cs" />
+    <Compile Include="..\ServerCloakData\Ext.cs" Link="Linked\Ext.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+</Project>
